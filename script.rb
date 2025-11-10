@@ -41,7 +41,7 @@ end
 
 def launch_program
   manager = ContactManager.new
-  manager.load_contacts
+  # manager.load_contacts
 
   display_help
 end
